@@ -1,0 +1,11 @@
+# genomics large data
+*.fa
+*.fasta
+*.gtf
+*.gct
+*.bam
+*.fastq
+*.gz
+data/
+genome/
+annotation/
